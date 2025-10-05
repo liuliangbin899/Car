@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- 允许FileProvider访问应用的内部存储files目录 -->
+    <files-path name="my_images" path="/" />
+    <!-- 允许FileProvider访问应用的外部缓存目录，用于存储临时文件 -->
+    <external-cache-path name="temp_images" path="." />
+</paths>

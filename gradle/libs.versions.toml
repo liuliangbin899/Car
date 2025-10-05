@@ -1,0 +1,44 @@
+[versions]
+agp = "8.13.0"
+kotlin = "2.2.0" # 更新 Kotlin 版本为 2.2.0
+coreKtx = "1.13.1"
+junit = "4.13.2"
+junitVersion = "1.3.0"
+espressoCore = "3.7.0"
+appcompat = "1.7.1"
+material = "1.13.0"
+composeBom = "2024.06.00" # Compose Bill of Materials 版本
+activityCompose = "1.9.0" # 为 activity-compose 添加版本
+composeCompiler = "2.2.0" # Compose 编译器版本，与 kotlinCompilerExtensionVersion 对应，更新为 2.2.0
+materialIconsExtended = "1.6.8" # 添加 material-icons-extended 的版本
+coil = "2.6.0" # Coil 版本
+pictureSelector = "v3.11.2" # PictureSelector 图片选择库
+
+[libraries]
+androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
+junit = { group = "junit", name = "junit", version.ref = "junit" }
+androidx-junit = { group = "androidx.test.ext", name = "junit", version.ref = "junitVersion" }
+androidx-espresso-core = { group = "androidx.test.espresso", name = "espressoCore", version.ref = "espressoCore" }
+androidx-appcompat = { group = "androidx.appcompat", name = "appcompat", version.ref = "appcompat" }
+material = { group = "com.google.android.material", name = "material", version.ref = "material" }
+
+androidx-compose-bom = { group = "androidx.compose", name = "compose-bom", version.ref = "composeBom" }
+androidx-activity-compose = { group = "androidx.activity", name = "activity-compose", version.ref = "activityCompose" } # 添加 activity-compose 依赖
+androidx-ui = { group = "androidx.compose.ui", name = "ui" }
+androidx-ui-graphics = { group = "androidx.compose.ui", name = "ui-graphics" }
+androidx-ui-tooling = { group = "androidx.compose.ui", name = "ui-tooling" }
+androidx-ui-tooling-preview = { group = "androidx.compose.ui", name = "ui-tooling-preview" }
+androidx-material3 = { group = "androidx.compose.material3", name = "material3" }
+androidx-compose-material-iconsExtended = { group = "androidx.compose.material", name = "material-icons-extended", version.ref = "materialIconsExtended" } # 添加 material-icons-extended 库定义
+
+coil-compose = { group = "io.coil-kt", name = "coil-compose", version.ref = "coil" }
+
+# PictureSelector 图片选择库
+picture-selector = { group = "io.github.lucksiege", name = "pictureselector", version.ref = "pictureSelector" }
+picture-selector-compress = { group = "io.github.lucksiege", name = "compress", version.ref = "pictureSelector" }
+picture-selector-ucrop = { group = "io.github.lucksiege", name = "ucrop", version.ref = "pictureSelector" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
+compose-compiler = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "composeCompiler" }
